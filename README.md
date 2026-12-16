@@ -1,8 +1,12 @@
-# mossbauer-dft
+![Mössbauer DFT · Layfield Lab at the University of St. Thomas](.github/cover.png)
 
-Predict ⁵⁷Fe Mössbauer parameters (δ, ΔE_Q, η; later A-tensors and ZFS) from DFT with ORCA 6.x.
-The default installation includes the command line, local browser app, chemical drawing and RDKit conversion.
-Review and approve a scientific plan, generate its inputs, then run the calculations yourself or with your own agent.
+[Installation](#install-for-users) &nbsp; · &nbsp; [Guided example](#quick-start) &nbsp; · &nbsp; [Study workbench](#study-workbench) &nbsp; · &nbsp; [Caveats](#status--caveats) &nbsp; · &nbsp; [Layfield Lab](https://layfield-lab.github.io/)
+
+**Predict ⁵⁷Fe Mössbauer parameters from ORCA calculations.** Use the local browser app or command line to plan a study, prepare ORCA 6.x inputs and interpret the isomer shift (δ), quadrupole splitting (ΔE_Q) and asymmetry parameter (η).
+
+Start with the guided ferrocene and iron chloride example. Review the calculation plan, run the approved inputs and check whether the calibration matches your computational method before comparing predictions with experiment.
+
+## Inside the package
 
 | module | purpose |
 |---|---|
